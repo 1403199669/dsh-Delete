@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Quick delete",
+    "description": "Adds quick delete actions to the Session and workspace context menus. Deletion skips the trash and permanently removes Session logs; deleting a workspace also removes all of its Sessions and their subagent and side-conversation descendants while keeping the folder on disk."
+  }
+}

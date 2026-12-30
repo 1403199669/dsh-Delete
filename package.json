@@ -1,0 +1,60 @@
+{
+  "name": "dsh-quick-delete",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Quick delete for DeepSeek Harness Sessions and workspaces: permanently removes selected Sessions or a workspace's Sessions, skipping the trash.",
+  "author": "1403199669",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1403199669/dsh-Delete.git"
+  },
+  "homepage": "https://github.com/1403199669/dsh-Delete#readme",
+  "bugs": {
+    "url": "https://github.com/1403199669/dsh-Delete/issues"
+  },
+  "icon": "./icon.svg",
+  "keywords": [
+    "deepseek-harness",
+    "deepseek",
+    "dsh",
+    "dsh-plugin",
+    "quick-delete",
+    "session-delete",
+    "workspace-delete"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.2",
+    "node": ">=20"
+  },
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}
